@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repair Design Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Yeseva+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">IC "REPAIR DESIGN PROJECT"</a>
+            <nav class="nav">
+                <a href="#" class="nav__link nav__link--active">HOME</a>
+                <a href="#" class="nav__link">PROJECTS</a>
+                <a href="#" class="nav__link">MEASUREMENT</a>
+                <a href="#" class="nav__link">TEAM</a>
+                <a href="#" class="nav__link">REVIEWS</a>
+                <a href="#" class="nav__link">CONTACTS</a>
+            </nav>
+            <a href="tel:+79287683239" class="phone">+7 (928) 768-32-39</a>
+            <button class="button button--primary">REQUEST A CALL</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Секция 1 Hero -->
+        <section class="section section--hero">
+            <div class="container">
+                <h1 class="section__title section__title--hero">TURNKEY REPAIR IN THE CITY OF <span>Rostov-on-Don</span>
+                </h1>
+                <p class="section__subtitle">Get ready-made turnkey repairs on time with work time saving up to 45 days
+                    and 20% from cost of materials due to the organization of work</p>
+                <div class="hero-buttons">
+                    <button class="button button--secondary">CALCULATE THE COST</button>
+                    <button class="button button--outline">SUBMIT YOUR APPLICATION</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Секция 2 -->
+        <section class="section section--projects">
+            <div class="container">
+                <div class="projects-content">
+                    <!-- Левая сторона -->
+                    <div class="projects-info">
+                        <h2 class="section__title">COMPLETED PROJECTS</h2>
+                        <p class="section__text">Only a small part of the work performed by our company is presented on
+                            the site. For 14 years on in the construction market we have made happy more than 1000
+                            families</p>
+                        <div class="project-details">
+                            <div class="project-detail">
+                                <h3 class="project-detail__title">CITY:</h3>
+                                <p class="project-detail__value">Rostov-on-Don<br> LCD admiral</p>
+                            </div>
+                            <div class="project-detail">
+                                <h3 class="project-detail__title">APARTMENT AREA:</h3>
+                                <p class="project-detail__value">81 m2</p>
+                            </div>
+                            <div class="project-detail">
+                                <h3 class="project-detail__title">REPAIR TIME:</h3>
+                                <p class="project-detail__value">3.5 months</p>
+                            </div>
+                            <div class="project-detail">
+                                <h3 class="project-detail__title">REPAIR COST:</h3>
+                                <p class="project-detail__value">Upon request</p>
+                            </div>
+                        </div>
+                        <div class="slider-controls">
+                            <button class="slider-btn slider-btn--prev">‹</button>
+                            <div class="slider-indicators">
+                                <span class="indicator active"></span>
+                                <span class="indicator"></span>
+                                <span class="indicator"></span>
+                            </div>
+                            <button class="slider-btn slider-btn--next">›</button>
+                        </div>
+                    </div>
+
+                    <!-- Правая сторона -->
+                    <div class="projects-image-wrapper">
+                        <!-- Навигация по проектам (табы) -->
+                        <div class="projects-nav">
+                            <button class="projects-nav__item projects-nav__item--active">ROSTOV-ON-DON,
+                                ADMIRAL</button>
+                            <button class="projects-nav__item">SOCHI THIEVES</button>
+                            <button class="projects-nav__item">ROSTOV-ON-DON PATRIOTIC</button>
+                        </div>
+                        <!-- Фотография проекта -->
+                        <div class="project-image">
+                            <img src="images/section2.svg" alt="Rostov-on-Don, Admiral" class="project__image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Секция 3 -->
+        <section class="section section--control">
+            <div class="container">
+                <h2 class="section__title title__mobile">ONLINE CONTROL</h2>
+                <div class="control-video">
+                    <!-- <img src="images/section3_video.svg" alt="Online Control Video"> -->
+                    <button class="play-button">
+                        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="15" cy="15" r="15" fill="#E3B873" />
+                            <path d="M12 20L20 15L12 10V20Z" fill="white" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="control-text">
+                    <p>At each facility, a camera is installed that broadcasts the progress of work on the clock. At any
+                        time, you can go to our website and monitor the progress of work in your apartment. You can
+                        watch the live broadcast from one of our facilities!</p>
+                    <p>Leave a request below and you will receive a link to the broadcast.</p>
+                </div>
+                <form class="control-form">
+                    <div class="form-group">
+                        <div class="form-field">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="What is your name:" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" placeholder="Your phone number:" required>
+                        </div>
+                    </div>
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="agree" required>
+                        <label for="agree">I agree to the processing of personal data</label>
+                    </div>
+                    <button type="submit" class="button button--primary controll__button">SUBMIT</button>
+                </form>
+            </div>
+        </section>
+
+
+
+
+        <!-- Секция 4 -->
+        <section class="section section--repair">
+            <div class="container">
+                <h2 class="section__title">TYPES OF REPAIR</h2>
+                <div class="repair-cards">
+                    <div class="repair-card">
+                        <img src="images/section4_1.svg" alt="Redecorating">
+                        <div class="repair-card__overlay">
+                            <h3 class="repair-card__title">Redecorating</h3>
+                            <ul class="repair-list">
+                                <li>Dismantling of old coatings</li>
+                                <li>Wallpapering</li>
+                                <li>Painting walls and ceilings</li>
+                                <li>Laying flooring</li>
+                                <li>Replacing plumbing</li>
+                                <li>Replacing sockets and switches</li>
+                                <li>Replacing doors</li>
+                            </ul>
+                            <p class="repair-card__cost">FROM 900 RUB / M2</p>
+                        </div>
+                    </div>
+
+
+                    <div class="repair-card">
+                        <img src="images/section4_2.svg" alt="Overhaul">
+                        <div class="repair-card__overlay">
+                            <h3 class="repair-card__title">Overhaul</h3>
+                            <ul class="repair-list">
+                                <li>Dismantling of old coatings</li>
+                                <li>Wallpapering</li>
+                                <li>Painting walls and ceilings</li>
+                                <li>Laying flooring</li>
+                                <li>Replacing plumbing</li>
+                                <li>Replacing sockets and switches</li>
+                                <li>Replacing doors</li>
+                            </ul>
+                            <p class="repair-card__cost">FROM 1800 RUB / M2</p>
+                        </div>
+                    </div>
+                    <div class="repair-card">
+                        <img src="images/section4_3.svg" alt="Designer Repair">
+                        <div class="repair-card__overlay">
+                            <h3 class="repair-card__title">Designer Repair</h3>
+                            <ul class="repair-list">
+                                <li>Dismantling of old coatings</li>
+                                <li>Wallpapering</li>
+                                <li>Painting walls and ceilings</li>
+                                <li>Laying flooring</li>
+                                <li>Replacing plumbing</li>
+                                <li>Replacing sockets and switches</li>
+                                <li>Replacing doors</li>
+                            </ul>
+                            <p class="repair-card__cost">FROM 4000 RUB / M2</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Секция 6 -->
+        <section class="section section--measurement">
+            <div class="container">
+                <div class="measurement-content">
+                    <div class="measurement-steps">
+                        <div class="step">
+                            <div class="step__number">01</div>
+                            <div class="step__text">Our specialist will arrive for measurements per day contact, or
+                                appoint a date convenient for you</div>
+                        </div>
+                        <div class="step">
+                            <div class="step__number">02</div>
+                            <div class="step__text">Free metering</div>
+                        </div>
+                        <div class="step">
+                            <div class="step__number">03</div>
+                            <div class="step__text">Free consultation</div>
+                        </div>
+                        <div class="step">
+                            <div class="step__number">04</div>
+                            <div class="step__text">Get a cost estimate and the timing of your future repairs</div>
+                        </div>
+                    </div>
+                    <div class="measurement-form">
+                        <h3>Leave a request for free departure of the measurer</h3>
+                        <form class="form">
+                            <div class="form-field">
+                                <label for="measurer-name">Name</label>
+                                <input type="text" id="measurer-name" placeholder="What is your name:" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="measurer-phone">Phone</label>
+                                <input type="tel" id="measurer-phone" placeholder="Your phone number:" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="measurer-email">Email</label>
+                                <input type="email" id="measurer-email" placeholder="Your email" required>
+                            </div>
+                            <div class="form-checkbox">
+                                <input type="checkbox" id="measurer-agree" required>
+                                <label for="measurer-agree">I agree to the processing of personal data</label>
+                            </div>
+                            <button type="submit" class="button button--primary">CALL THE MEASURER</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="savings-info">
+                    <div class="savings-icon">
+                        <img src="images/section6_metka.svg" alt="metka">
+                    </div>
+                    <p>Help save 10 - 20% of the cost of materials</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция 5 -->
+        <section class="section section--fantasies">
+            <div class="container">
+                <div class="fantasies-content">
+                    <div class="fantasies-list">
+                        <h2 class="section__title">WE REALIZE YOUR WILDEST FANTASIES</h2>
+                        <ul>
+                            <li class="active">American classic</li>
+                            <li>Empire</li>
+                            <li>Classical</li>
+                            <li>Loft</li>
+                            <li>Provence</li>
+                            <li>Romanticism</li>
+                            <li>Scandinavian style</li>
+                            <li>Mediterranean style</li>
+                            <li>High tech</li>
+                            <li>Eclecticism</li>
+                        </ul>
+                    </div>
+                    <div class="fantasies-images">
+                        <img src="images/section6_1.svg" alt="American classic" class="section6_1">
+                        <img src="images/section6_2.svg" alt="Empire" class="section6_2">
+                        <img src="images/section6_3.svg" alt="Classical" class="section6_3">
+                        <img src="images/section6_4.svg" alt="Loft" class="section6_4">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Секция 7  Клиенты -->
+        <section class="section section--clients">
+            <div class="container">
+                <h2 class="section__title">OUR CLIENTS</h2>
+                <p class="section__subtitle">80% of our customers recommend us to their friends and family.</p>
+                <div class="clients-cards">
+                    <div class="client-card">
+                        <div class="client-card__header">
+                            <img src="images/fedora.svg" alt="Fedosova Maria Konstantinovna">
+                            <h3>Fedosova Maria Konstantinovna</h3>
+                        </div>
+                        <div class="client-card__body">
+                            <p>I want to thank the guys for their work. We put your shower part in repair. I am very
+                                grateful that i referred to the repair as to my own. Great thanks i express the project
+                                to georgia for its professionalism and approach. The repair process was turned out in
+                                terms, faster than anticipated. Team mobile and professional. Works performed
+                                qualitatively without comments. quality satisfied. Prices democratic. i recommend these
+                                masters.</p>
+                        </div>
+                        <div class="client-card__footer">
+                            <div class="stat">
+                                <img src="images/clients_razmer.svg" alt="clients_razmer">
+                                <span>40 M2</span>
+                            </div>
+                            <div class="stat">
+                                <img src="images/clients_dny.svg" alt="clients_dny">
+                                <span>48 DAYS</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="client-card">
+                        <div class="client-card__header">
+                            <img src="images/afans.svg" alt="Afanasyev Sergey Alexandrovich">
+                            <h3>Afanasyev Sergey Alexandrovich</h3>
+                        </div>
+                        <div class="client-card__body">
+                            <p>I want to thank the guys for their work. We put your shower part in repair. I am very
+                                grateful that i referred to the repair as to my own. Great thanks i express the project
+                                to georgia for its professionalism and approach. The repair process was turned out in
+                                terms, faster than anticipated. Team mobile and professional. Works performed
+                                qualitatively without comments. quality satisfied. Prices democratic. i recommend these
+                                masters.</p>
+                        </div>
+                        <div class="client-card__footer">
+                            <div class="stat">
+                                <img src="images/clients_razmer.svg" alt="clients_razmer">
+                                <span>90 M2</span>
+                            </div>
+                            <div class="stat">
+                                <img src="images/clients_dny.svg" alt="clients_dny">
+                                <span>128 DAYS</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="client-card">
+                        <div class="client-card__header">
+                            <img src="images/kiriev.svg" alt="Kiriev Egor Leonidovich">
+                            <h3>Kiriev Egor Leonidovich</h3>
+                        </div>
+                        <div class="client-card__body">
+                            <p>I want to thank the guys for their work. We put your shower part in repair. I am very
+                                grateful that i referred to the repair as to my own. Great thanks i express the project
+                                to georgia for its professionalism and approach. The repair process was turned out in
+                                terms, faster than anticipated. Team mobile and professional. Works performed
+                                qualitatively without comments. quality satisfied. Prices democratic. i recommend these
+                                masters.</p>
+                        </div>
+                        <div class="client-card__footer">
+                            <div class="stat">
+                                <img src="images/clients_razmer.svg" alt="clients_razmer">
+                                <span>56 M2</span>
+                            </div>
+                            <div class="stat">
+                                <img src="images/clients_dny.svg" alt="clients_dny">
+                                <span>86 DAYS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Секция 8: Questions -->
+        <div class="container pop">
+            <h2 class="section__title">HAVE ANY QUESTIONS?</h2>
+            <form class="questions-form">
+                <div class="form-group">
+                    <div class="form-field">
+                        <label for="question-name">Name</label>
+                        <input type="text" id="question-name" placeholder="What is your name:" required="">
+                    </div>
+                    <div class="form-field">
+                        <label for="question-phone">Phone</label>
+                        <input type="tel" id="question-phone" placeholder="Your phone number:" required="">
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label for="question-text">Question</label>
+                    <textarea id="question-text" placeholder="I want to know:" required=""></textarea>
+                </div>
+                <div class="form-checkbox">
+                    <input type="checkbox" id="question-agree" required="">
+                    <label for="question-agree">I agree to the processing of personal data</label>
+                </div>
+                <button type="submit" class="button button--primary">SUBMIT</button>
+            </form>
+        </div>
+
+
+
+        <!-- Секция 9 Map -->
+        <section class="section section--contact">
+            <div class="container">
+                <div class="contact-info">
+                    <p>ROSTOV-ON-DON, NANSEN ST., 239 SHOPPING CENTER DECORUM TEL +7 (928) 768 32 29</p>
+                    <div class="social-icons">
+                        <img src="images/map_mail.svg" alt="map_mail">
+
+                        <img src="images/map_foto.svg" alt="map_foto.svg">
+
+                    </div>
+                </div>
+                <div class="map">
+                    <img src="images/futer.svg" alt="Map of Rostov-on-Don">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <a href="#" class="logo">IC "REPAIR DESIGN PROJECT"</a>
+            <nav class="nav">
+                <a href="#" class="nav__link nav__link--active">HOME</a>
+                <a href="#" class="nav__link">PROJECTS</a>
+                <a href="#" class="nav__link">MEASUREMENT</a>
+                <a href="#" class="nav__link">TEAM</a>
+                <a href="#" class="nav__link">REVIEWS</a>
+                <a href="#" class="nav__link">CONTACTS</a>
+            </nav>
+            <a href="tel:+79287683239" class="phone">+7 (928) 768-32-39</a>
+            <button class="button button--primary">REQUEST A CALL</button>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
